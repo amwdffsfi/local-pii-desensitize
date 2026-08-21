@@ -141,7 +141,7 @@ local-pii-desensitize/
 
 [MIT License](./LICENSE) — 可自由使用、修改、分发。
 
-> 发布前提醒：LICENSE 中的版权人「黄奎敏」请替换为你自己的 GitHub 用户名或姓名。
+> 发布前提醒：LICENSE 中的版权人「amwdffsfi」请替换为你自己的 GitHub 用户名或姓名。
 
 ## ❌ 免责声明
 
